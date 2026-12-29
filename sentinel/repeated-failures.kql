@@ -1,0 +1,7 @@
+// Lab threshold; fixed 15-minute UTC buckets.
+SigninLogs
+| where TimeGenerated >= ago(1h) and tostring(ResultType) == "50126"
+| where isnotempty(UserPrincipalName) and isnotempty(IPAddress)
+| summarize Failures=count() by UserPrincipalName, IPAddress, Window=bin(TimeGenerated, 15m)
+| where Failures >= 5
+| order by Failures desc

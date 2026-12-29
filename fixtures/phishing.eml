@@ -1,0 +1,12 @@
+From: IT Training <notice@example.test>
+To: analyst@example.test
+Reply-To: help@training.example.invalid
+Subject: Synthetic sign-in review exercise
+Date: Mon, 5 Jan 2026 12:00:00 +0000
+Authentication-Results: mail.example.test; dmarc=fail header.from=example.test
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+This is a fictional training message. Review this reserved URL:
+https://login.example.test/review
+No live destination exists.

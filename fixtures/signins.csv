@@ -1,0 +1,17 @@
+TimeGenerated,UserPrincipalName,IPAddress,ResultType
+2026-01-05T10:01:00Z,alex@example.test,192.0.2.10,50126
+2026-01-05T10:02:00Z,alex@example.test,192.0.2.10,50126
+2026-01-05T10:03:00Z,alex@example.test,192.0.2.10,50126
+2026-01-05T10:04:00Z,alex@example.test,192.0.2.10,50126
+2026-01-05T10:05:00Z,alex@example.test,192.0.2.10,50126
+2026-01-05T10:07:00Z,alex@example.test,192.0.2.10,0
+2026-01-05T10:02:00Z,bea@example.test,198.51.100.20,50126
+2026-01-05T10:03:00Z,cam@example.test,198.51.100.20,50126
+2026-01-05T10:04:00Z,dev@example.test,198.51.100.20,50126
+2026-01-05T10:05:00Z,eli@example.test,198.51.100.20,50126
+2026-01-05T10:06:00Z,fay@example.test,198.51.100.20,50126
+2026-01-05T10:08:00Z,normal@example.test,203.0.113.7,50126
+2026-01-05T10:09:00Z,normal@example.test,203.0.113.7,0
+2026-01-05T10:10:00Z,mfa@example.test,203.0.113.7,50074
+2026-01-05T10:11:00Z,mfa@example.test,203.0.113.7,0
+2026-01-05T10:30:00Z,alex@example.test,192.0.2.10,0

@@ -1,0 +1,5 @@
+index=soc_lab sourcetype="soc:signin" ResultType="50126" UserPrincipalName=* IPAddress=*
+| bin _time span=15m
+| stats count AS Failures BY _time UserPrincipalName IPAddress
+| where Failures >= 5
+| sort - Failures

@@ -1,0 +1,13 @@
+// The preceding 15 minutes are relative to each successful event.
+let Failed = SigninLogs
+| where TimeGenerated >= ago(75m) and tostring(ResultType) == "50126"
+| where isnotempty(UserPrincipalName) and isnotempty(IPAddress)
+| project FailureTime=TimeGenerated, UserPrincipalName, IPAddress;
+SigninLogs
+| where TimeGenerated >= ago(1h) and tostring(ResultType) == "0"
+| where isnotempty(UserPrincipalName) and isnotempty(IPAddress)
+| project SuccessTime=TimeGenerated, UserPrincipalName, IPAddress, SuccessId=Id
+| join kind=inner Failed on UserPrincipalName, IPAddress
+| where FailureTime < SuccessTime and FailureTime >= SuccessTime - 15m
+| summarize Failures=count(), FirstFailure=min(FailureTime), LastFailure=max(FailureTime) by SuccessId, SuccessTime, UserPrincipalName, IPAddress
+| where Failures >= 5

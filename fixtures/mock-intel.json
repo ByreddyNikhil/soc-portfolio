@@ -1,0 +1,4 @@
+{
+  "192.0.2.10": {"verdict": "exercise-suspicious", "source": "fictional SOC fixture"},
+  "login.example.test": {"verdict": "exercise-suspicious", "source": "fictional SOC fixture"}
+}

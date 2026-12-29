@@ -1,0 +1,7 @@
+# All indicators are reserved/synthetic examples, not threat intelligence.
+192.0.2.10
+LOGIN.EXAMPLE.TEST.
+login.example.test
+203.0.113.7
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+invalid input

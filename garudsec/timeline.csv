@@ -1,0 +1,7 @@
+timestamp_utc,host,event,detail
+2026-01-05T13:00:00Z,WORKSTATION-B,login,expected lab account
+2026-01-05T13:01:00Z,WORKSTATION-A,login,expected lab account
+2026-01-05T13:03:00Z,WORKSTATION-A,usb_insert,unknown device label DEMO-USB
+2026-01-05T13:04:00Z,WORKSTATION-A,process_start,unclassified local process; command line unavailable
+2026-01-05T13:05:00Z,WORKSTATION-A,outbound_connection,192.0.2.55; destination reserved for documentation
+2026-01-05T13:06:00Z,WORKSTATION-A,alert,synthetic unusual endpoint activity
